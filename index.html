@@ -320,12 +320,20 @@
   .pwa-band .row p{font-size:.88rem;color:rgb(var(--c-on-surface-variant))}
   .pwa-band .row b{display:block;color:rgb(var(--c-on-surface));font-family:Charter,"Iowan Old Style",Palatino,Georgia,serif;font-weight:400;font-size:1.02rem;margin-bottom:6px}
 
-  footer{border-top:1px solid rgb(var(--c-outline-variant)/.7);padding:44px 0;margin-top:40px}
-  .foot{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:18px}
-  .foot .studio{font-family:Charter,"Iowan Old Style",Palatino,Georgia,serif;color:rgb(var(--c-on-surface))}
-  .foot .studio span{color:rgb(var(--c-primary))}
-  .foot small{color:rgb(var(--c-on-surface-variant)/.7);font-size:.8rem}
-
+  footer{border-top:1px solid rgb(var(--c-outline-variant)/.7);padding:48px 0 52px;margin-top:40px}
+  .colo-head{display:flex;align-items:center;gap:10px;justify-content:center;color:rgb(var(--c-primary))}
+  .colo-ic{width:26px;height:26px;flex:none;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+  .colo-text{text-align:center;margin:10px auto 26px;max-width:560px;font-family:Charter,"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;font-size:1.02rem;color:rgb(var(--c-on-surface-variant))}
+  .colo-text em{font-style:italic;color:rgb(var(--c-on-surface))}
+  .colo-text code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:.85em;background:rgb(var(--c-surface-container));border-radius:6px;padding:1px 6px}
+  .foot-bottom{display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:12px 28px;border-top:1px solid rgb(var(--c-outline-variant)/.5);padding-top:22px;font-size:.86rem;color:rgb(var(--c-on-surface-variant))}
+  .foot-bottom a{color:inherit;text-decoration:none}
+  .foot-bottom strong{color:rgb(var(--c-on-surface));font-weight:600}
+  .foot-bottom a:hover strong{color:rgb(var(--c-primary))}
+  .foot-bottom .arr{font-size:.8em;color:rgb(var(--c-primary))}
+  .foot-links{display:flex;gap:22px;flex-wrap:wrap}
+  .foot-links a{color:rgb(var(--c-on-surface-variant));text-decoration:none;transition:color .2s}
+  .foot-links a:hover{color:rgb(var(--c-primary))}
   @media (prefers-reduced-motion: reduce){*{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
 
   /* ---------- responsive ---------- */
@@ -643,9 +651,27 @@
 </section>
 
 <footer>
-  <div class="wrap foot">
-    <div class="studio">Little <span>Elsewhere</span></div>
-    <small><span class="it">Fatto a lume di gradienti e zero spoiler · © 2026</span><span class="en">Made by gradient lamplight, zero spoilers · © 2026</span></small>
+  <div class="wrap">
+    <div class="colo-head" aria-hidden="true">
+      <svg class="colo-ic" viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M12 2v3"/>
+        <path d="M5.5 13a6.5 6.5 0 0 1 13 0z"/>
+        <path d="M3.5 13h17"/>
+        <circle cx="12" cy="16" r="1.6"/>
+        <path d="M12 20v2"/>
+        <path d="M6.2 18.6l1.1 1.1"/>
+        <path d="M17.8 18.6l-1.1 1.1"/>
+      </svg>
+    </div>
+    <p class="colo-text"><span class="it">Fatto a lume di <em>gradienti</em> e zero spoiler, in un unico <code>index.html</code> che non tradisce nessun capitolo.</span><span class="en">Made by gradient lamplight and zero spoilers, in a single <code>index.html</code> that never spoils a chapter.</span></p>
+    <div class="foot-bottom">
+      <p>© 2026 reAIding companion · <span class="it">Un progetto di</span><span class="en">A project by</span> <a href="https://littlelsewhere.pages.dev/" target="_blank" rel="noopener"><strong>Little Elsewhere</strong> <span class="arr" aria-hidden="true">↗</span></a></p>
+      <nav class="foot-links" aria-label="Footer">
+        <a href="privacy.html"><span class="it">Privacy policy</span><span class="en">Privacy policy</span></a>
+        <a href="terms.html"><span class="it">Termini di servizio</span><span class="en">Terms of service</span></a>
+        <a href="https://github.com/elsewhere-s0ph/ReAIding-Companion" target="_blank" rel="noopener">GitHub</a>
+      </nav>
+    </div>
   </div>
 </footer>
 
