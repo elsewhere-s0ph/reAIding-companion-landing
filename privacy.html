@@ -7,10 +7,16 @@
 <meta name="theme-color" media="(prefers-color-scheme: light)" content="#0B6B6D">
 <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0B1517">
 <link rel="canonical" href="https://reaiding-home.pages.dev/privacy.html">
+<link rel="alternate" hreflang="it" href="https://reaiding-home.pages.dev/privacy.html">
+<link rel="alternate" hreflang="en" href="https://reaiding-home.pages.dev/en/privacy.html">
+<link rel="alternate" hreflang="x-default" href="https://reaiding-home.pages.dev/privacy.html">
 <meta property="og:title" content="reAIding companion — Privacy policy">
 <meta property="og:description" content="Niente account, niente server: i tuoi libri, le tue chiavi e le tue letture restano sul dispositivo.">
 <meta property="og:type" content="website">
+<meta property="og:locale" content="it_IT">
+<meta property="og:locale:alternate" content="en_US">
 <meta property="og:url" content="https://reaiding-home.pages.dev/privacy.html">
+<meta name="twitter:card" content="summary">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
 <title>reAIding companion — Privacy policy</title>
 <style>
@@ -103,9 +109,6 @@
     radial-gradient(900px 460px at 8% 2%, rgb(var(--c-tertiary)/.08), transparent 60%),
     rgb(var(--c-surface))}
   .wrap{max-width:1060px;margin:0 auto;padding:0 24px}
-  .en{display:none}
-  body.lang-en .it{display:none}
-  body.lang-en .en{display:inline}
   nav{position:sticky;top:0;z-index:50;backdrop-filter:blur(14px);background:rgb(var(--c-surface)/.75);border-bottom:1px solid rgb(var(--c-outline-variant)/.7)}
   .nav-inner{display:flex;align-items:center;gap:14px;padding:12px 0}
   .brand{font-size:1.12rem;color:rgb(var(--c-on-surface));text-decoration:none;display:flex;align-items:center;gap:11px;white-space:nowrap;flex:none}
@@ -116,8 +119,8 @@
   .nav-links a{color:rgb(var(--c-on-surface-variant));text-decoration:none;font-size:.92rem;transition:color .2s}
   .nav-links a:hover{color:rgb(var(--c-primary))}
   .lang{display:flex;gap:2px;border:1px solid rgb(var(--c-outline-variant)/.7);border-radius:999px;padding:3px;flex:none}
-  .lang button{background:none;border:0;color:rgb(var(--c-on-surface-variant));font-size:.78rem;padding:4px 12px;border-radius:999px;cursor:pointer;font-family:inherit;transition:background .2s,color .2s}
-  .lang button.active{background:rgb(var(--c-primary-container));color:rgb(var(--c-on-primary-container))}
+  .lang a{color:rgb(var(--c-on-surface-variant));font-size:.78rem;padding:4px 12px;border-radius:999px;font-family:inherit;transition:background .2s,color .2s;text-decoration:none;display:inline-block}
+  .lang a.active{background:rgb(var(--c-primary-container));color:rgb(var(--c-on-primary-container))}
   .theme-btn{display:inline-flex;align-items:center;justify-content:center;width:38px;height:38px;border:1px solid rgb(var(--c-outline-variant)/.7);border-radius:999px;background:none;color:rgb(var(--c-on-surface-variant));cursor:pointer;flex:none;transition:background .2s,color .2s}
   .theme-btn:hover{background:rgb(var(--c-primary)/.1);color:rgb(var(--c-primary))}
   .theme-btn .ic{width:17px;height:17px}
@@ -153,7 +156,7 @@
     .nav-inner{gap:8px}
     .brand b span{display:none}
     .brand{font-size:.92rem}
-    .lang button{padding:5px 10px;font-size:.72rem}
+    .lang a{padding:5px 10px;font-size:.72rem}
     .theme-btn{width:40px;height:40px}
     .nav-cta{padding:9px 14px;font-size:.82rem}
     .doc{padding-top:40px}
@@ -188,35 +191,35 @@
       <b>reAIding <span>companion</span></b>
     </a>
     <div class="nav-links">
-      <a href="index.html"><span class="it">Torna alla home</span><span class="en">Back to home</span></a>
+      <a href="index.html">Torna alla home</a>
     </div>
-    <div class="lang" role="group" aria-label="Language">
-      <button id="btn-it" class="active">IT</button>
-      <button id="btn-en">EN</button>
+    <div class="lang" role="group" aria-label="Lingua">
+      <a class="active" href="privacy.html" aria-current="true">IT</a>
+      <a href="en/privacy.html" hreflang="en">EN</a>
     </div>
     <button id="theme-btn" class="theme-btn" aria-label="Tema chiaro/scuro">
       <svg class="ic"><use href="#i-moon"/></svg>
     </button>
     <a class="btn btn-primary nav-cta" href="https://reaiding-companion.pages.dev/">
-      <span class="it">Apri l'app</span><span class="en">Open the app</span>
+      Apri l'app
     </a>
   </div>
 </nav>
 
 <main class="doc">
-<h1><span class="it">Privacy policy</span><span class="en">Privacy policy</span></h1>
-<p class="updated"><span class="it">Aggiornata a dicembre 2026</span><span class="en">Updated December 2026</span></p>
-<p><span class="it">reAIding companion è costruito su un'idea semplice: per non farti spoiler, non deve sapere niente più del necessario. Questa pagina riassume come funzionano i dati, in parole normali.</span><span class="en">reAIding companion is built on a simple idea: to avoid spoilers, it must know nothing beyond the necessary. This page sums up how data works, in plain words.</span></p>
-<h2><span class="it">Niente account, niente server</span><span class="en">No accounts, no servers</span></h2>
-<p><span class="it">L'app gira interamente sul tuo dispositivo e nel tuo browser. Non esistono account, non esiste un nostro server che riceve i tuoi dati, non usiamo traccianti.</span><span class="en">The app runs entirely on your device and in your browser. There are no accounts, none of our servers receive your data, and we use no trackers.</span></p>
-<h2><span class="it">I libri restano sul dispositivo</span><span class="en">Your books stay on your device</span></h2>
-<p><span class="it">I libri che apri (EPUB e MOBI senza DRM) non lasciano mai il telefono: non vengono caricati da nessuna parte, verso nessuno.</span><span class="en">The books you open (DRM-free EPUB and MOBI) never leave your phone: they are not uploaded anywhere, to anyone.</span></p>
-<h2><span class="it">L'AI vede solo quello che hai già letto</span><span class="en">The AI only sees what you've already read</span></h2>
-<p><span class="it">Lo Spoiler Shield filtra ogni domanda: al modello arriva solo il testo dei capitoli che hai già letto. Puoi scegliere tra <strong>una chiave API tua</strong>, salvata solo sul dispositivo (di provider come OpenAI, Gemini o Groq), oppure <strong>un modello locale</strong> sul telefono. Se usi un provider esterno valgono le sue condizioni sulla privacy; noi non vediamo mai le tue conversazioni, perché non passano da noi.</span><span class="en">The Spoiler Shield filters every question: only the text of the chapters you have already read reaches the model. You can choose between <strong>your own API key</strong>, stored on the device only (from providers like OpenAI, Gemini or Groq), or <strong>a local model</strong> on your phone. If you use an external provider, its privacy terms apply; we never see your conversations, because they never pass through us.</span></p>
-<h2><span class="it">Cancellare tutto è facile</span><span class="en">Deleting everything is easy</span></h2>
-<p><span class="it">Disinstalla l'app (o cancella i dati del sito dal browser) e sparisce tutto: libri, note, cronologia, chiavi. Non c'è nulla da cancellare «da parte nostra», perché da parte nostra non c'è niente.</span><span class="en">Uninstall the app (or clear the site's data from the browser) and everything is gone: books, notes, history, keys. There is nothing to delete "on our side", because on our side there is nothing.</span></p>
-<h2><span class="it">Contatti</span><span class="en">Contact</span></h2>
-<p><span class="it">Domande sulla privacy? Scrivici: </span><span class="en">Questions about privacy? Write to us: </span><a href="mailto:littlelsewhere@outlook.com">littlelsewhere@outlook.com</a>.</p>
+<h1>Privacy policy</h1>
+<p class="updated">Aggiornata a dicembre 2026</p>
+<p>reAIding companion è costruito su un'idea semplice: per non farti spoiler, non deve sapere niente più del necessario. Questa pagina riassume come funzionano i dati, in parole normali.</p>
+<h2>Niente account, niente server</h2>
+<p>L'app gira interamente sul tuo dispositivo e nel tuo browser. Non esistono account, non esiste un nostro server che riceve i tuoi dati, non usiamo traccianti.</p>
+<h2>I libri restano sul dispositivo</h2>
+<p>I libri che apri (EPUB e MOBI senza DRM) non lasciano mai il telefono: non vengono caricati da nessuna parte, verso nessuno.</p>
+<h2>L'AI vede solo quello che hai già letto</h2>
+<p>Lo Spoiler Shield filtra ogni domanda: al modello arriva solo il testo dei capitoli che hai già letto. Puoi scegliere tra <strong>una chiave API tua</strong>, salvata solo sul dispositivo (di provider come OpenAI, Gemini o Groq), oppure <strong>un modello locale</strong> sul telefono. Se usi un provider esterno valgono le sue condizioni sulla privacy; noi non vediamo mai le tue conversazioni, perché non passano da noi.</p>
+<h2>Cancellare tutto è facile</h2>
+<p>Disinstalla l'app (o cancella i dati del sito dal browser) e sparisce tutto: libri, note, cronologia, chiavi. Non c'è nulla da cancellare «da parte nostra», perché da parte nostra non c'è niente.</p>
+<h2>Contatti</h2>
+<p>Domande sulla privacy? Scrivici: <a href="mailto:littlelsewhere@outlook.com">littlelsewhere@outlook.com</a>.</p>
 </main>
 
 <footer>
@@ -232,12 +235,12 @@
         <path d="M17.8 18.6l-1.1 1.1"/>
       </svg>
     </div>
-    <p class="colo-text"><span class="it">Fatto a lume di <em>gradienti</em> e zero spoiler, in un unico <code>index.html</code> che non tradisce nessun capitolo.</span><span class="en">Made by gradient lamplight and zero spoilers, in a single <code>index.html</code> that never spoils a chapter.</span></p>
+    <p class="colo-text">Fatto a lume di <em>gradienti</em> e zero spoiler, in un unico <code>index.html</code> che non tradisce nessun capitolo.</p>
     <div class="foot-bottom">
-      <p>© 2026 reAIding companion · <span class="it">Un progetto di</span><span class="en">A project by</span> <a href="https://littlelsewhere.pages.dev/" target="_blank" rel="noopener"><strong>Little Elsewhere</strong> <span class="arr" aria-hidden="true">↗</span></a></p>
+      <p>© 2026 reAIding companion · Un progetto di <a href="https://littlelsewhere.pages.dev/" target="_blank" rel="noopener"><strong>Little Elsewhere</strong> <span class="arr" aria-hidden="true">↗</span></a></p>
       <nav class="foot-links" aria-label="Footer">
-        <a href="privacy.html"><span class="it">Privacy policy</span><span class="en">Privacy policy</span></a>
-        <a href="terms.html"><span class="it">Termini di servizio</span><span class="en">Terms of service</span></a>
+        <a href="privacy.html">Privacy policy</a>
+        <a href="terms.html">Termini di servizio</a>
         <a href="https://github.com/elsewhere-s0ph/ReAIding-Companion" target="_blank" rel="noopener">GitHub</a>
       </nav>
     </div>
@@ -269,15 +272,6 @@
   }catch(e){}
   syncThemeBtn();
 
-  // bilingue (stessa chiave della landing)
-  const btnIt=document.getElementById('btn-it');
-  const btnEn=document.getElementById('btn-en');
-  function setLang(l){
-    document.body.classList.toggle('lang-en',l==='en');
-    document.documentElement.lang=l;
-    btnIt.classList.toggle('active',l==='it');
-    btnEn.classList.toggle('active',l==='en');
-    try{localStorage.setItem('reaiding-lang',l)}catch(e){}
   }
   btnIt.addEventListener('click',()=>setLang('it'));
   btnEn.addEventListener('click',()=>setLang('en'));
