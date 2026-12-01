@@ -271,14 +271,6 @@
     if(saved==='light'||saved==='dark') document.documentElement.setAttribute('data-theme',saved);
   }catch(e){}
   syncThemeBtn();
-
-  }
-  btnIt.addEventListener('click',()=>setLang('it'));
-  btnEn.addEventListener('click',()=>setLang('en'));
-  try{
-    const savedLang=localStorage.getItem('reaiding-lang');
-    if(savedLang==='it'||savedLang==='en') setLang(savedLang);
-  }catch(e){}
 </script>
 </body>
 </html>
