@@ -3,7 +3,11 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Il compagno di lettura AI che non fa spoiler. Read and ask, without spoilers.">
+<meta name="description" content="Il compagno di lettura AI che non fa spoiler.">
+<link rel="canonical" href="https://reaiding-home.pages.dev/">
+<link rel="alternate" hreflang="it" href="https://reaiding-home.pages.dev/">
+<link rel="alternate" hreflang="en" href="https://reaiding-home.pages.dev/en/">
+<link rel="alternate" hreflang="x-default" href="https://reaiding-home.pages.dev/">
 <meta name="theme-color" media="(prefers-color-scheme: light)" content="#0B6B6D">
 <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0B1517">
 <meta property="og:title" content="reAIding companion — Leggi e chiedi, senza spoiler">
@@ -132,10 +136,6 @@
 
   .wrap{max-width:1060px;margin:0 auto;padding:0 24px}
 
-  /* ---------- bilingue ---------- */
-  .en{display:none}
-  body.lang-en .it{display:none}
-  body.lang-en .en{display:inline}
 
   /* ---------- nav ---------- */
   nav{
@@ -153,8 +153,8 @@
   .nav-links a{color:rgb(var(--c-on-surface-variant));text-decoration:none;font-size:.92rem;transition:color .2s}
   .nav-links a:hover{color:rgb(var(--c-primary))}
   .lang{display:flex;gap:2px;border:1px solid rgb(var(--c-outline-variant)/.7);border-radius:999px;padding:3px;flex:none}
-  .lang button{background:none;border:0;color:rgb(var(--c-on-surface-variant));font-size:.78rem;padding:4px 12px;border-radius:999px;cursor:pointer;font-family:inherit;transition:background .2s,color .2s}
-  .lang button.active{background:rgb(var(--c-primary-container));color:rgb(var(--c-on-primary-container))}
+  .lang a{color:rgb(var(--c-on-surface-variant));font-size:.78rem;padding:4px 12px;border-radius:999px;font-family:inherit;transition:background .2s,color .2s;text-decoration:none;display:inline-block}
+  .lang a.active{background:rgb(var(--c-primary-container));color:rgb(var(--c-on-primary-container))}
   .theme-btn{
     display:inline-flex;align-items:center;justify-content:center;width:38px;height:38px;
     border:1px solid rgb(var(--c-outline-variant)/.7);border-radius:999px;background:none;
@@ -356,7 +356,7 @@
     .nav-inner{gap:8px}
     .brand b span{display:none}
     .brand{font-size:.92rem}
-    .lang button{padding:5px 10px;font-size:.72rem}
+    .lang a{padding:5px 10px;font-size:.72rem}
     .theme-btn{width:40px;height:40px}
     .nav-cta{padding:9px 14px;font-size:.82rem}
   }
@@ -411,19 +411,19 @@
       <b>reAIding <span>companion</span></b>
     </a>
     <div class="nav-links">
-      <a href="#shield"><span class="it">Spoiler Shield</span><span class="en">Spoiler Shield</span></a>
-      <a href="#ai"><span class="it">La tua AI</span><span class="en">Your AI</span></a>
-      <a href="#come"><span class="it">Come funziona</span><span class="en">How it works</span></a>
+      <a href="#shield">Spoiler Shield</a>
+      <a href="#ai">La tua AI</a>
+      <a href="#come">Come funziona</a>
     </div>
-    <div class="lang" role="group" aria-label="Language">
-      <button id="btn-it" class="active">IT</button>
-      <button id="btn-en">EN</button>
+    <div class="lang" role="group" aria-label="Lingua">
+      <a class="active" href="./" aria-current="true">IT</a>
+      <a href="en/" hreflang="en">EN</a>
     </div>
     <button id="theme-btn" class="theme-btn" aria-label="Tema chiaro/scuro">
       <svg class="ic"><use href="#i-moon"/></svg>
     </button>
     <a class="btn btn-primary nav-cta" href="https://reaiding-companion.pages.dev/">
-      <span class="it">Apri l'app</span><span class="en">Open the app</span>
+      Apri l'app
     </a>
   </div>
 </nav>
@@ -431,36 +431,36 @@
 <header class="wrap">
   <div class="hero-grid">
     <div>
-      <div class="eyebrow"><span class="dot"></span><span class="it">Compagno di lettura · PWA</span><span class="en">Reading companion · PWA</span></div>
+      <div class="eyebrow"><span class="dot"></span>Compagno di lettura · PWA</div>
       <h1>
-        <span class="it">Leggi e chiedi.<br><em>Senza spoiler.</em></span>
-        <span class="en">Read and ask.<br><em>Without spoilers.</em></span>
+        Leggi e chiedi.<br><em>Senza spoiler.</em>
+        
       </h1>
       <p class="lede">
-        <span class="it">reAIding companion risponde alle tue domande sul libro usando <strong>solo quello che hai già letto</strong>. Lo chiamiamo Spoiler Shield: l'AI non vede i capitoli che non hai ancora raggiunto. Non perché sia buona — perché non può.</span>
-        <span class="en">reAIding companion answers your questions about the book using <strong>only what you have already read</strong>. We call it the Spoiler Shield: the AI never sees the chapters you haven't reached yet. Not because it's well-behaved — because it can't.</span>
+        reAIding companion risponde alle tue domande sul libro usando <strong>solo quello che hai già letto</strong>. Lo chiamiamo Spoiler Shield: l'AI non vede i capitoli che non hai ancora raggiunto. Non perché sia buona — perché non può.
+        
       </p>
       <div class="hero-ctas">
-        <a class="btn btn-primary" href="https://reaiding-companion.pages.dev/"><span class="it">Apri nel browser</span><span class="en">Open in the browser</span></a>
-        <a class="btn btn-ghost" href="#come"><span class="it">Come funziona</span><span class="en">How it works</span></a>
+        <a class="btn btn-primary" href="https://reaiding-companion.pages.dev/">Apri nel browser</a>
+        <a class="btn btn-ghost" href="#come">Come funziona</a>
       </div>
       <p class="hero-note">
-        <span class="it">Nessun account. Nessun server. Il libro <b>resta sul tuo dispositivo</b>.</span>
-        <span class="en">No account. No server. The book <b>stays on your device</b>.</span>
+        Nessun account. Nessun server. Il libro <b>resta sul tuo dispositivo</b>.
+        
       </p>
       <p class="scroll-hint">
         <svg class="ic"><use href="#i-shield"/></svg>
-        <span class="it">Questa pagina non si svela in anticipo: i capitoli si sbloccano man mano che scorri.</span>
-        <span class="en">This page doesn't spoil itself: chapters unlock as you scroll.</span>
+        Questa pagina non si svela in anticipo: i capitoli si sbloccano man mano che scorri.
+        
       </p>
     </div>
 
     <div class="book" aria-label="App preview">
       <div class="book-top">
-        <span><span class="it">La Lanterna Rossa — cap. 5 di 12</span><span class="en">The Red Lantern — ch. 5 of 12</span></span>
-        <span class="lamp"><svg class="ic"><use href="#i-sun"/></svg><span class="it">luce calda · 21:47</span><span class="en">warm light · 21:47</span></span>
+        <span>La Lanterna Rossa — cap. 5 di 12</span>
+        <span class="lamp"><svg class="ic"><use href="#i-sun"/></svg>luce calda · 21:47</span>
       </div>
-      <h3><span class="it">Capitolo cinque <span class="sub">· Il molo di mezzo</span></span><span class="en">Chapter five <span class="sub">· The middle pier</span></span></h3>
+      <h3>Capitolo cinque <span class="sub">· Il molo di mezzo</span></h3>
       <div class="page-text">
         <p>La donna con il mantello grigio scese dal traghetto prima che gli ormeggi fossero fissati. Nella nebbia, il cappotto le si aprì come un paio d'ali stanche.</p>
         <p>— Non dovevi venire — disse, e Marco capì che era vero.</p>
@@ -477,16 +477,16 @@
       </div>
       <div class="chat">
         <div class="bubble user">
-          <span class="it">Chi è la donna con il mantello grigio?</span>
-          <span class="en">Who is the woman in the grey cloak?</span>
+          Chi è la donna con il mantello grigio?
+          
         </div>
         <div class="bubble ai">
-          <span class="it">Per ora sai solo che l'ha salvato al molo nel cap. 3 e che nessuno la chiama per nome. Il resto si sa <b>quando lo leggi</b>.</span>
-          <span class="en">So far you only know she saved him at the pier in ch. 3, and that nobody calls her by name. The rest you'll know <b>when you read it</b>.</span>
+          Per ora sai solo che l'ha salvato al molo nel cap. 3 e che nessuno la chiama per nome. Il resto si sa <b>quando lo leggi</b>.
+          
           <span class="shieldline">
             <svg class="ic"><use href="#i-shield"/></svg>
-            <span class="it">Spoiler Shield attivo · cap. 6–12 invisibili all'AI</span>
-            <span class="en">Spoiler Shield on · ch. 6–12 invisible to the AI</span>
+            Spoiler Shield attivo · cap. 6–12 invisibili all'AI
+            
           </span>
         </div>
       </div>
@@ -497,51 +497,51 @@
 <section id="shield" class="wrap chapter">
   <div class="lock-badge">
     <svg class="ic"><use href="#i-lock"/></svg>
-    <span class="it">Capitolo I bloccato · continua a scorrere</span>
-    <span class="en">Chapter I locked · keep scrolling</span>
+    Capitolo I bloccato · continua a scorrere
+    
   </div>
   <div class="chapter-body">
     <div class="sec-head">
-      <div class="kicker"><span class="it">Capitolo I · Spoiler Shield</span><span class="en">Chapter I · Spoiler Shield</span><svg class="ic klock"><use href="#i-lock"/></svg></div>
+      <div class="kicker">Capitolo I · Spoiler Shield<svg class="ic klock"><use href="#i-lock"/></svg></div>
       <h2>
-        <span class="it">Un'AI che sa fermarsi in tempo.</span>
-        <span class="en">An AI that knows when to stop.</span>
+        Un'AI che sa fermarsi in tempo.
+        
       </h2>
       <p>
-        <span class="it">Ogni volta che chiedi qualcosa, l'AI riceve solo i capitoli che hai già letto. Il resto è fuori dalla sua portata, letteralmente: non viene inviato, non viene letto, non esiste per lei.</span>
-        <span class="en">Every time you ask something, the AI receives only the chapters you've already read. The rest is out of its reach, literally: it isn't sent, isn't read, doesn't exist for it.</span>
+        Ogni volta che chiedi qualcosa, l'AI riceve solo i capitoli che hai già letto. Il resto è fuori dalla sua portata, letteralmente: non viene inviato, non viene letto, non esiste per lei.
+        
       </p>
     </div>
     <div class="cursor-line">
       <svg class="ic"><use href="#i-chev"/></svg>
-      <span class="it">sei qui · cap. 6 su 12</span><span class="en">you are here · ch. 6 of 12</span>
+      sei qui · cap. 6 su 12
       <div class="wavy"><span style="width:42%"></span></div>
     </div>
     <div class="chapters">
-      <span class="chip read"><span class="it">Cap. 1</span><span class="en">Ch. 1</span></span>
-      <span class="chip read"><span class="it">Cap. 2</span><span class="en">Ch. 2</span></span>
-      <span class="chip read"><span class="it">Cap. 3</span><span class="en">Ch. 3</span></span>
-      <span class="chip read"><span class="it">Cap. 4</span><span class="en">Ch. 4</span></span>
-      <span class="chip read"><span class="it">Cap. 5</span><span class="en">Ch. 5</span></span>
+      <span class="chip read">Cap. 1</span>
+      <span class="chip read">Cap. 2</span>
+      <span class="chip read">Cap. 3</span>
+      <span class="chip read">Cap. 4</span>
+      <span class="chip read">Cap. 5</span>
       <span class="chip current"><span class="now-dot"></span></span>
-      <span class="chip locked"><span class="it">Cap. 6</span><span class="en">Ch. 6</span><svg class="ic"><use href="#i-lock"/></svg></span>
-      <span class="chip locked"><span class="it">Cap. 7</span><span class="en">Ch. 7</span><svg class="ic"><use href="#i-lock"/></svg></span>
-      <span class="chip locked"><span class="it">Cap. 8</span><span class="en">Ch. 8</span><svg class="ic"><use href="#i-lock"/></svg></span>
-      <span class="chip locked"><span class="it">Cap. 9</span><span class="en">Ch. 9</span><svg class="ic"><use href="#i-lock"/></svg></span>
-      <span class="chip locked"><span class="it">Cap. 10</span><span class="en">Ch. 10</span><svg class="ic"><use href="#i-lock"/></svg></span>
-      <span class="chip locked"><span class="it">Cap. 11</span><span class="en">Ch. 11</span><svg class="ic"><use href="#i-lock"/></svg></span>
-      <span class="chip locked"><span class="it">Cap. 12</span><span class="en">Ch. 12</span><svg class="ic"><use href="#i-lock"/></svg></span>
+      <span class="chip locked">Cap. 6<svg class="ic"><use href="#i-lock"/></svg></span>
+      <span class="chip locked">Cap. 7<svg class="ic"><use href="#i-lock"/></svg></span>
+      <span class="chip locked">Cap. 8<svg class="ic"><use href="#i-lock"/></svg></span>
+      <span class="chip locked">Cap. 9<svg class="ic"><use href="#i-lock"/></svg></span>
+      <span class="chip locked">Cap. 10<svg class="ic"><use href="#i-lock"/></svg></span>
+      <span class="chip locked">Cap. 11<svg class="ic"><use href="#i-lock"/></svg></span>
+      <span class="chip locked">Cap. 12<svg class="ic"><use href="#i-lock"/></svg></span>
     </div>
     <div class="shield-expl">
       <div class="glass">
         <span class="num">01</span>
-        <h4><span class="it">Man mano che leggi, il mondo dell'AI cresce</span><span class="en">As you read, the AI's world grows</span></h4>
-        <p><span class="it">Arrivi al capitolo 7? Da quel momento può parlarne. Il tuo ritmo decide cosa sa — non il contrario.</span><span class="en">Reach chapter 7? From then on it can talk about it. Your pace decides what it knows — not the other way around.</span></p>
+        <h4>Man mano che leggi, il mondo dell'AI cresce</h4>
+        <p>Arrivi al capitolo 7? Da quel momento può parlarne. Il tuo ritmo decide cosa sa — non il contrario.</p>
       </div>
       <div class="glass">
         <span class="num">02</span>
-        <h4><span class="it">Puoi chiedere quello che vuoi</span><span class="en">Ask anything you want</span></h4>
-        <p><span class="it">"Ricordo perché è in fuga?" "Questo nome era già uscito?" Domande libere, risposte entro i confini della tua lettura.</span><span class="en">"Why is she on the run again?" "Was this name mentioned before?" Free questions, answers within the borders of your reading.</span></p>
+        <h4>Puoi chiedere quello che vuoi</h4>
+        <p>"Ricordo perché è in fuga?" "Questo nome era già uscito?" Domande libere, risposte entro i confini della tua lettura.</p>
       </div>
     </div>
   </div>
@@ -550,39 +550,39 @@
 <section id="ai" class="wrap chapter">
   <div class="lock-badge">
     <svg class="ic"><use href="#i-lock"/></svg>
-    <span class="it">Capitolo II bloccato · continua a scorrere</span>
-    <span class="en">Chapter II locked · keep scrolling</span>
+    Capitolo II bloccato · continua a scorrere
+    
   </div>
   <div class="chapter-body">
     <div class="sec-head">
-      <div class="kicker"><span class="it">Capitolo II · La tua AI, le tue regole</span><span class="en">Chapter II · Your AI, your rules</span><svg class="ic klock"><use href="#i-lock"/></svg></div>
+      <div class="kicker">Capitolo II · La tua AI, le tue regole<svg class="ic klock"><use href="#i-lock"/></svg></div>
       <h2>
-        <span class="it">Porti la tua intelligenza, noi portiamo il libro.</span>
-        <span class="en">You bring the intelligence, we bring the book.</span>
+        Porti la tua intelligenza, noi portiamo il libro.
+        
       </h2>
       <p>
-        <span class="it">Nessun abbonamento nascosto: colleghi la chiave che hai già, oppure un modello che gira direttamente sul tuo telefono.</span>
-        <span class="en">No hidden subscription: connect the key you already have, or a model that runs right on your phone.</span>
+        Nessun abbonamento nascosto: colleghi la chiave che hai già, oppure un modello che gira direttamente sul tuo telefono.
+        
       </p>
     </div>
     <div class="cards">
       <div class="card">
         <span class="icon"><svg class="ic"><use href="#i-key"/></svg></span>
-        <h4><span class="it">La tua chiave</span><span class="en">Your key</span></h4>
-        <p><span class="it">Usi la tua chiave API del modello che preferisci. Resta sul dispositivo, nelle opzioni dell'app: non passa da noi perché noi non ci siamo.</span><span class="en">Use your own API key for the model you prefer. It stays on the device, in the app options: it never goes through us, because there is no "us".</span></p>
-        <span class="tag"><span class="it">Chiave sul device</span><span class="en">Key on device</span></span>
+        <h4>La tua chiave</h4>
+        <p>Usi la tua chiave API del modello che preferisci. Resta sul dispositivo, nelle opzioni dell'app: non passa da noi perché noi non ci siamo.</p>
+        <span class="tag">Chiave sul device</span>
       </div>
       <div class="card">
         <span class="icon"><svg class="ic"><use href="#i-phone"/></svg></span>
-        <h4><span class="it">Modello sul telefono</span><span class="en">Model on your phone</span></h4>
-        <p><span class="it">Puoi scaricare un modello locale e chiedere anche in aereo, in metro, o nella baita senza campo. Funziona uguale.</span><span class="en">Download a local model and ask even on a plane, on the metro, or in the mountain hut with no signal. Works just the same.</span></p>
-        <span class="tag"><span class="it">Anche offline</span><span class="en">Offline too</span></span>
+        <h4>Modello sul telefono</h4>
+        <p>Puoi scaricare un modello locale e chiedere anche in aereo, in metro, o nella baita senza campo. Funziona uguale.</p>
+        <span class="tag">Anche offline</span>
       </div>
       <div class="card">
         <span class="icon"><svg class="ic"><use href="#i-book"/></svg></span>
-        <h4><span class="it">Il libro è tuo</span><span class="en">The book is yours</span></h4>
-        <p><span class="it">EPUB o MOBI senza DRM, aggiunto in due tocchi. Niente libreria cloud, niente account: il file resta dove l'hai messo.</span><span class="en">DRM-free EPUB or MOBI, added in two taps. No cloud library, no account: the file stays where you put it.</span></p>
-        <span class="tag"><span class="it">Niente account, niente server</span><span class="en">No account, no server</span></span>
+        <h4>Il libro è tuo</h4>
+        <p>EPUB o MOBI senza DRM, aggiunto in due tocchi. Niente libreria cloud, niente account: il file resta dove l'hai messo.</p>
+        <span class="tag">Niente account, niente server</span>
       </div>
     </div>
   </div>
@@ -591,29 +591,29 @@
 <section id="come" class="wrap chapter">
   <div class="lock-badge">
     <svg class="ic"><use href="#i-lock"/></svg>
-    <span class="it">Capitolo III bloccato · continua a scorrere</span>
-    <span class="en">Chapter III locked · keep scrolling</span>
+    Capitolo III bloccato · continua a scorrere
+    
   </div>
   <div class="chapter-body">
     <div class="sec-head">
-      <div class="kicker"><span class="it">Capitolo III · Come funziona</span><span class="en">Chapter III · How it works</span><svg class="ic klock"><use href="#i-lock"/></svg></div>
+      <div class="kicker">Capitolo III · Come funziona<svg class="ic klock"><use href="#i-lock"/></svg></div>
       <h2>
-        <span class="it">Tre passi, zero cerimonie.</span>
-        <span class="en">Three steps, zero ceremony.</span>
+        Tre passi, zero cerimonie.
+        
       </h2>
     </div>
     <div class="steps">
       <div class="step">
-        <h4><span class="it">Aggiungi un libro</span><span class="en">Add a book</span></h4>
-        <p><span class="it">EPUB o MOBI senza DRM. Due tocchi e sei in lettura, con la luce che ti piace.</span><span class="en">DRM-free EPUB or MOBI. Two taps and you're reading, with the light you like.</span></p>
+        <h4>Aggiungi un libro</h4>
+        <p>EPUB o MOBI senza DRM. Due tocchi e sei in lettura, con la luce che ti piace.</p>
       </div>
       <div class="step">
-        <h4><span class="it">Collega la tua AI</span><span class="en">Connect your AI</span></h4>
-        <p><span class="it">La tua chiave, oppure un modello scaricato sul telefono. Si cambia quando vuoi.</span><span class="en">Your own key, or a model downloaded to your phone. Swap it whenever you like.</span></p>
+        <h4>Collega la tua AI</h4>
+        <p>La tua chiave, oppure un modello scaricato sul telefono. Si cambia quando vuoi.</p>
       </div>
       <div class="step">
-        <h4><span class="it">Leggi e chiedi</span><span class="en">Read and ask</span></h4>
-        <p><span class="it">Fai le domande che il libro ti mette in testa. L'AI risponde solo con ciò che hai già letto.</span><span class="en">Ask the questions the book puts in your head. The AI answers only with what you've already read.</span></p>
+        <h4>Leggi e chiedi</h4>
+        <p>Fai le domande che il libro ti mette in testa. L'AI risponde solo con ciò che hai già letto.</p>
       </div>
     </div>
   </div>
@@ -622,28 +622,28 @@
 <section id="pwa" class="wrap chapter">
   <div class="lock-badge">
     <svg class="ic"><use href="#i-lock"/></svg>
-    <span class="it">Capitolo IV bloccato · continua a scorrere</span>
-    <span class="en">Chapter IV locked · keep scrolling</span>
+    Capitolo IV bloccato · continua a scorrere
+    
   </div>
   <div class="chapter-body">
     <div class="pwa-band">
-      <div class="kicker"><span class="it">Capitolo IV · Perché PWA</span><span class="en">Chapter IV · Why PWA</span><svg class="ic klock"><use href="#i-lock"/></svg></div>
+      <div class="kicker">Capitolo IV · Perché PWA<svg class="ic klock"><use href="#i-lock"/></svg></div>
       <h2>
-        <span class="it">Si apre nel browser. Si installa se ti va.</span>
-        <span class="en">Opens in the browser. Installs if you feel like it.</span>
+        Si apre nel browser. Si installa se ti va.
+        
       </h2>
       <div class="row">
         <div>
-          <b><span class="it">Subito, senza store</span><span class="en">Instant, no store</span></b>
-          <p><span class="it">Niente download da cui uscire delusi: apri il link e stai già leggendo.</span><span class="en">No downloads to regret: open the link and you're already reading.</span></p>
+          <b>Subito, senza store</b>
+          <p>Niente download da cui uscire delusi: apri il link e stai già leggendo.</p>
         </div>
         <div>
-          <b><span class="it">Si installa, non si impone</span><span class="en">Installs, doesn't impose</span></b>
-          <p><span class="it">Se ti piace, la aggiungi alla schermata home. Nessuna icona preinstallata con sensi di colpa.</span><span class="en">If you like it, add it to your home screen. No pre-installed icons with guilt attached.</span></p>
+          <b>Si installa, non si impone</b>
+          <p>Se ti piace, la aggiungi alla schermata home. Nessuna icona preinstallata con sensi di colpa.</p>
         </div>
         <div>
-          <b><span class="it">Il tuo telefono, i tuoi dati</span><span class="en">Your phone, your data</span></b>
-          <p><span class="it">Libri, chiavi e domande vivono sul dispositivo. La privacy qui non è un upgrade a pagamento.</span><span class="en">Books, keys and questions live on your device. Privacy here isn't a paid upgrade.</span></p>
+          <b>Il tuo telefono, i tuoi dati</b>
+          <p>Libri, chiavi e domande vivono sul dispositivo. La privacy qui non è un upgrade a pagamento.</p>
         </div>
       </div>
     </div>
@@ -663,12 +663,12 @@
         <path d="M17.8 18.6l-1.1 1.1"/>
       </svg>
     </div>
-    <p class="colo-text"><span class="it">Fatto a lume di <em>gradienti</em> e zero spoiler, in un unico <code>index.html</code> che non tradisce nessun capitolo.</span><span class="en">Made by gradient lamplight and zero spoilers, in a single <code>index.html</code> that never spoils a chapter.</span></p>
+    <p class="colo-text">Fatto a lume di <em>gradienti</em> e zero spoiler, in un unico <code>index.html</code> che non tradisce nessun capitolo.</p>
     <div class="foot-bottom">
-      <p>© 2026 reAIding companion · <span class="it">Un progetto di</span><span class="en">A project by</span> <a href="https://littlelsewhere.pages.dev/" target="_blank" rel="noopener"><strong>Little Elsewhere</strong> <span class="arr" aria-hidden="true">↗</span></a></p>
+      <p>© 2026 reAIding companion · Un progetto di <a href="https://littlelsewhere.pages.dev/" target="_blank" rel="noopener"><strong>Little Elsewhere</strong> <span class="arr" aria-hidden="true">↗</span></a></p>
       <nav class="foot-links" aria-label="Footer">
-        <a href="privacy.html"><span class="it">Privacy policy</span><span class="en">Privacy policy</span></a>
-        <a href="terms.html"><span class="it">Termini di servizio</span><span class="en">Terms of service</span></a>
+        <a href="privacy.html">Privacy policy</a>
+        <a href="terms.html">Termini di servizio</a>
         <a href="https://github.com/elsewhere-s0ph/ReAIding-Companion" target="_blank" rel="noopener">GitHub</a>
       </nav>
     </div>
@@ -744,15 +744,6 @@
   }catch(e){}
   syncThemeBtn();
 
-  // bilingue
-  const btnIt=document.getElementById('btn-it');
-  const btnEn=document.getElementById('btn-en');
-  function setLang(l){
-    document.body.classList.toggle('lang-en',l==='en');
-    document.documentElement.lang=l;
-    btnIt.classList.toggle('active',l==='it');
-    btnEn.classList.toggle('active',l==='en');
-    try{localStorage.setItem('reaiding-lang',l)}catch(e){}
   }
   btnIt.addEventListener('click',()=>setLang('it'));
   btnEn.addEventListener('click',()=>setLang('en'));
