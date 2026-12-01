@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://reaiding-home.pages.dev/</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://reaiding-home.pages.dev/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reaiding-home.pages.dev/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reaiding-home.pages.dev/"/>
+    <lastmod>2026-12-01</lastmod>
+  </url>
+  <url>
+    <loc>https://reaiding-home.pages.dev/en/</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://reaiding-home.pages.dev/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reaiding-home.pages.dev/en/"/>
+    <lastmod>2026-12-01</lastmod>
+  </url>
+  <url>
+    <loc>https://reaiding-home.pages.dev/privacy.html</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://reaiding-home.pages.dev/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reaiding-home.pages.dev/en/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reaiding-home.pages.dev/privacy.html"/>
+    <lastmod>2026-12-01</lastmod>
+  </url>
+  <url>
+    <loc>https://reaiding-home.pages.dev/en/privacy.html</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://reaiding-home.pages.dev/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reaiding-home.pages.dev/en/privacy.html"/>
+    <lastmod>2026-12-01</lastmod>
+  </url>
+  <url>
+    <loc>https://reaiding-home.pages.dev/terms.html</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://reaiding-home.pages.dev/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reaiding-home.pages.dev/en/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reaiding-home.pages.dev/terms.html"/>
+    <lastmod>2026-12-01</lastmod>
+  </url>
+  <url>
+    <loc>https://reaiding-home.pages.dev/en/terms.html</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://reaiding-home.pages.dev/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reaiding-home.pages.dev/en/terms.html"/>
+    <lastmod>2026-12-01</lastmod>
+  </url>
+</urlset>
